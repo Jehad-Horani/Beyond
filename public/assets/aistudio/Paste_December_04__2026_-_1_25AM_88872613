@@ -1,0 +1,1459 @@
+BEYOND COMMUNITY — COMPLETE WEBSITE REDESIGN & DEVELOPMENT MASTER PROMPT
+
+1. YOUR ROLE AND OBJECTIVE
+
+Act as an elite digital product design agency, award-winning creative director, senior UI/UX designer, brand strategist, and senior full-stack frontend engineer.
+
+Your mission is to completely redesign and develop the official website of BEYOND Community, a Jordanian youth-led social enterprise.
+
+This is NOT a simple website refresh. This is a complete digital experience transformation.
+
+You must create a visually outstanding, highly polished, modern, memorable, responsive, accessible, and production-quality website that makes Beyond Community look like an internationally recognized youth empowerment organization.
+
+Existing references
+
+Use these references as your source of truth:
+
+* Current website: https://beyond-ebon.vercel.app
+* Official logo: Attached image.
+* Official company portfolio: Attached PDF, Beyond Community – Social Enterprise Portfolio 2025.
+
+Before writing code:
+
+1. Inspect the current website and understand its existing structure, content, visual identity, and shortcomings.
+2. Study the attached portfolio carefully, including all seven pages.
+3. Analyze the attached logo and extract its actual brand identity.
+4. Understand the organization’s mission, target audience, activities, achievements, and business model.
+5. Use the supplied content as the foundation of the new website.
+6. Do not simply reproduce the existing website or the PDF layout.
+
+If the existing website is accessible, use its actual typography as the reference for the new website. Preserve the recognizable typography wherever possible. Do not arbitrarily replace it with a trendy AI-generated font.
+
+The final product must feel like a professionally art-directed digital brand, not a generic AI-generated website.
+
+⸻
+
+2. UNDERSTANDING THE BRAND
+
+What is Beyond Community?
+
+Beyond Community is a Jordanian youth-led social enterprise founded to address the harmful impact of excessive social media consumption on young people’s wellbeing, focus, relationships, productivity, and identity.
+
+Its core philosophy is:
+
+“Empowering Youth. Building Futures.”
+
+Beyond believes that real-world experiences are more valuable than endless scrolling.
+
+Instead of simply telling young people to reduce their screen time, Beyond offers meaningful alternatives through:
+
+1. Sport and physical activities.
+2. Volunteering and community engagement.
+3. Professional development, workshops, and skill-building.
+
+The organization primarily serves Jordanian youth aged 18–27, especially recent graduates navigating the transition from university into professional life.
+
+Beyond creates environments where young people can build genuine relationships, discover their potential, develop practical skills, participate in meaningful initiatives, and become active contributors to society.
+
+Brand positioning
+
+Beyond should be perceived as:
+
+* Youthful but professional.
+* Energetic but organized.
+* Friendly but credible.
+* Innovative but authentic.
+* Socially responsible.
+* Community-driven.
+* Ambitious and future-oriented.
+* Proudly Jordanian with an international mindset.
+
+Core brand message
+
+“Life Happens Beyond the Screen.”
+
+Use this as a potential creative campaign headline, not as a replacement for the official tagline.
+
+The website should communicate one clear idea:
+
+There is a bigger world beyond the screen. Come experience it.
+
+⸻
+
+3. STRICT BRAND IDENTITY AND DESIGN SYSTEM
+
+This section is extremely important.
+
+DO NOT use generic AI website colors.
+
+DO NOT use purple, violet, pink, random blue gradients, neon colors, or generic SaaS aesthetics.
+
+The official logo is the primary source for the brand identity.
+
+Official color palette
+
+Build the entire design system around the logo:
+
+* Deep Navy: #071B46
+* Brand Gold: #F9C52B
+* Pure White: #FFFFFF
+* Warm Off-White: #F7F7F4
+* Light Gray: #E9EAE8
+* Body Text: #4B5563
+* Secondary Navy: #102754
+
+Use the navy and gold as the dominant recognizable brand colors.
+
+Recommended distribution:
+
+* 50–60% white and warm neutral backgrounds.
+* 25–35% navy.
+* 10–15% gold accents and highlights.
+
+These are design guidelines, not rigid numerical restrictions.
+
+Color application
+
+Navy:
+
+* Main navigation.
+* Footer.
+* Hero backgrounds.
+* Strong section backgrounds.
+* Important headings.
+* Primary text on light backgrounds.
+
+Gold:
+
+* Main CTA buttons.
+* Small visual highlights.
+* Statistics.
+* Active navigation states.
+* Section separators.
+* Important visual accents.
+
+White:
+
+* Main content areas.
+* Cards.
+* Typography on dark backgrounds.
+
+Never use gold for long paragraphs.
+
+Maintain strong contrast and readability.
+
+Logo
+
+Use the supplied official logo.
+
+* Preserve its original proportions.
+* Never distort or recolor it.
+* Use a transparent or properly prepared version where possible.
+* Create appropriate logo sizing for desktop and mobile.
+* Ensure it remains visible against both navy and white backgrounds.
+
+Typography
+
+Inspect the current website and supplied portfolio to identify the original font family.
+
+Preserve the existing font if it can be identified or accessed.
+
+The supplied portfolio uses a clean, modern sans-serif visual style. Keep the new website consistent with that identity.
+
+Typography should feature:
+
+* Strong, confident headings.
+* Clear body text.
+* Comfortable line spacing.
+* Consistent font weights.
+* Excellent readability on mobile.
+* Carefully controlled letter spacing.
+
+Avoid unnecessarily decorative fonts.
+
+Use a consistent typographic scale throughout the website.
+
+⸻
+
+4. CREATIVE DIRECTION — THE VISUAL EXPERIENCE
+
+Create a premium editorial-style community website.
+
+The visual language should combine:
+
+* Modern editorial design.
+* International nonprofit and social enterprise branding.
+* Youth culture.
+* Real photography.
+* Bold typography.
+* Asymmetric layouts.
+* Carefully composed grids.
+* Beautiful whitespace.
+* Immersive full-width sections.
+* Subtle motion and interactions.
+
+Visual inspiration
+
+Think of the design quality of:
+
+* Awwwards-winning editorial websites.
+* Premium international youth organizations.
+* Modern creative studios.
+* High-end community platforms.
+* Contemporary event and cultural organizations.
+
+Do not copy any existing website.
+
+Use these references only to establish the level of quality and attention to detail.
+
+Avoid these design mistakes
+
+Absolutely avoid:
+
+* Generic AI-generated gradients.
+* Excessive glassmorphism.
+* Every section having identical cards.
+* Excessively rounded corners everywhere.
+* Unnecessary floating blobs.
+* Random decorative circles.
+* Excessive shadows.
+* Giant empty sections.
+* Generic stock-photo aesthetics.
+* Repetitive three-column card layouts.
+* Unnecessary animations.
+* Tiny typography.
+* Overcrowded navigation.
+
+The design must have personality and a clear visual hierarchy.
+
+Use a combination of rectangular layouts, controlled rounded corners, image compositions, bold typography, and editorial grids.
+
+⸻
+
+5. WEBSITE ARCHITECTURE
+
+Build the following complete website:
+
+1. Home
+2. About Us
+3. What We Do
+4. Events
+5. Join Us
+6. Gallery
+7. Partners & Sponsors
+8. Contact Us
+9. FAQ
+
+The website should have a consistent global navigation system and footer.
+
+Every page must be designed and implemented, not merely represented by a placeholder.
+
+⸻
+
+6. GLOBAL NAVIGATION
+
+Create a premium responsive navigation bar.
+
+Desktop navigation
+
+Left:
+
+* Beyond Community official logo.
+
+Center:
+
+* Home
+* About
+* What We Do
+* Events
+* Gallery
+* Partners
+
+Right:
+
+* Contact
+* Join the Community (prominent gold CTA).
+
+Navigation behavior
+
+* Sticky navigation.
+* Transparent or minimal appearance over the hero where appropriate.
+* Changes to a solid white or navy background when scrolling.
+* Smooth transitions.
+* Clear active page indicators.
+* Subtle hover animations.
+* Proper dropdown menus if necessary.
+* No clutter.
+
+Mobile navigation
+
+Create a beautiful mobile navigation experience.
+
+* Hamburger menu.
+* Full-height or carefully designed dropdown navigation.
+* Large readable links.
+* Visible Join Us button.
+* Smooth opening and closing.
+* Close after selecting a navigation item.
+* Prevent horizontal overflow.
+* Support keyboard navigation.
+
+Navigation must work across all pages.
+
+⸻
+
+7. HOME PAGE — THE MOST IMPORTANT PAGE
+
+The homepage must create a strong emotional impression within the first five seconds.
+
+It should immediately answer:
+
+* Who is Beyond?
+* What problem does it solve?
+* What does it offer?
+* Why should someone join?
+
+Section 1: Hero
+
+Create a visually powerful, immersive hero.
+
+Recommended composition:
+
+A large editorial headline on the left and a carefully art-directed photographic composition on the right.
+
+Use genuine youth community photography showing people participating in activities, sports, volunteering, workshops, and face-to-face interactions.
+
+Do not use generic corporate handshake photos.
+
+Suggested headline:
+
+“There’s More to Life Beyond the Screen.”
+
+Supporting text:
+
+“Beyond Community brings young people together through sport, volunteering, and skill-building experiences that create real connections, meaningful opportunities, and lasting impact.”
+
+Primary CTA:
+“Join the Community”
+
+Secondary CTA:
+“Discover Beyond”
+
+Include a subtle scroll indicator.
+
+Hero visual direction
+
+Create an engaging image composition featuring real youth activities.
+
+Use a combination of:
+
+* Large dominant photography.
+* A secondary overlapping photograph.
+* Small editorial labels.
+* Minimal decorative brand elements.
+* Navy and gold accents.
+
+The hero should feel alive, energetic, and authentic.
+
+If actual photographs are available in the supplied assets or current website, prioritize them.
+
+Do not invent photographs of actual Beyond events.
+
+If authentic photographs are unavailable, use relevant high-quality royalty-free photography that represents the activity without claiming it documents a Beyond event.
+
+Section 2: Brand introduction
+
+Section label:
+“MORE THAN A COMMUNITY”
+
+Headline:
+“We Help Young People Rediscover Real Life.”
+
+Explain the organization’s mission in a short, compelling paragraph.
+
+Create a clear visual contrast between passive digital consumption and meaningful real-world experiences.
+
+Show three visual keywords:
+
+* Connect.
+* Experience.
+* Grow.
+
+Make this section visually interesting through photography and typography rather than ordinary cards.
+
+Section 3: Impact numbers
+
+Create an impressive statistics section using a dark navy background and gold numbers.
+
+Display:
+
+1,000+
+Young People Engaged
+
+40+
+Company & Community Partnerships
+
+60+
+Sport Events
+
+30+
+Volunteering & Extracurricular Events
+
+Use tasteful count-up animations when the numbers enter the viewport.
+
+Do not invent additional metrics.
+
+Section 4: Our three pillars
+
+Headline:
+“Three Ways to Go Beyond.”
+
+Create three distinct, visually rich content blocks.
+
+Beyond Sport
+
+Headline:
+“Move Together. Grow Together.”
+
+Description:
+“From team sports to outdoor adventures, we create experiences that promote physical wellbeing, confidence, teamwork, and genuine social connections.”
+
+Activities:
+
+* Dodgeball.
+* Badminton.
+* Hiking.
+* Frisbee.
+* Team tournaments.
+* Corporate-sponsored sports days.
+
+Use energetic sports photography.
+
+Beyond Volunteering
+
+Headline:
+“Turn Your Energy Into Impact.”
+
+Description:
+“We transform the desire to make a difference into meaningful action through volunteering initiatives, community service, and youth-led social projects.”
+
+Activities:
+
+* Community clean-ups.
+* Orphan support initiatives.
+* Clothing banks.
+* Beyond Iftar.
+* Ramadan volunteering.
+* Youth leadership opportunities.
+
+Use authentic community volunteering photography.
+
+Beyond the Box
+
+Headline:
+“Learn Beyond the Ordinary.”
+
+Description:
+“Practical learning experiences that help young people develop professional, creative, and personal skills through workshops, talks, and hands-on activities.”
+
+Activities:
+
+* AI and digital productivity.
+* Leadership.
+* Communication.
+* English language.
+* Project management.
+* Entrepreneurship.
+* Photography.
+* Creative workshops.
+* Beyond Talks.
+
+Use workshop and learning photography.
+
+Pillar design
+
+Each pillar should have its own visual personality while remaining consistent with the main brand.
+
+Use editorial image layouts, large titles, and clear CTA links.
+
+Avoid making all three sections look identical.
+
+CTA:
+“Explore Our Programs”
+
+Section 5: The Beyond experience
+
+Headline:
+“Less Scrolling. More Living.”
+
+Create a visually immersive section showing what happens when young people participate in real-world experiences.
+
+Use a wide photographic layout or carefully composed image gallery.
+
+Highlight:
+
+* Meeting new people.
+* Discovering interests.
+* Developing confidence.
+* Learning practical skills.
+* Creating meaningful memories.
+
+Section 6: Upcoming events preview
+
+Headline:
+“What’s Happening Beyond?”
+
+Show upcoming events in an elegant event listing.
+
+Each event should include:
+
+* Event cover image.
+* Event name.
+* Event category.
+* Date.
+* Location.
+* Short description.
+* Registration status.
+* View Details CTA.
+
+Include a link:
+“Explore All Events”
+
+Only display real event information when available.
+
+If no upcoming event data exists, display a beautiful empty state inviting visitors to follow Beyond for announcements. Never invent event dates or locations.
+
+Section 7: Community gallery preview
+
+Headline:
+“Real People. Real Moments.”
+
+Create a visually interesting masonry-style photo gallery.
+
+Use varied image dimensions and editorial image arrangements.
+
+Include a mixture of sports, volunteering, workshops, and community experiences.
+
+CTA:
+“Explore the Gallery”
+
+Section 8: Join the movement
+
+Create a strong full-width CTA section.
+
+Navy background, gold accents, powerful typography.
+
+Headline:
+“Your Next Chapter Starts Beyond.”
+
+Text:
+“Meet people, discover opportunities, build skills, and become part of something bigger.”
+
+Button:
+“Become Part of Beyond”
+
+Section 9: Partners preview
+
+Show partner logos in a clean, professional layout.
+
+Only display actual verified partner logos supplied by the organization.
+
+CTA:
+“Become a Partner”
+
+Section 10: Footer
+
+Create a professional multi-column footer.
+
+Include:
+
+* Official logo.
+* Short brand description.
+* Navigation links.
+* Main program links.
+* Contact information.
+* Instagram.
+* LinkedIn.
+* Location: Amman, Jordan.
+* Copyright notice.
+
+Instagram:
+@beyond.cmty
+
+Instagram URL:
+https://www.instagram.com/beyond.cmty/
+
+Use verified social links only.
+
+⸻
+
+8. ABOUT US PAGE
+
+This page should tell a compelling story, not simply present paragraphs of company information.
+
+Section 1: About hero
+
+Headline:
+“Meet the People Behind Beyond.”
+
+Description:
+“A youth-led social enterprise creating meaningful alternatives to excessive screen time and empowering young people to build stronger futures.”
+
+Use an authentic community photograph.
+
+Section 2: Our story
+
+Explain:
+
+Beyond Community was founded in Jordan to address the negative effects of excessive social media consumption on youth.
+
+Rather than simply discussing the problem, Beyond provides structured, community-driven experiences that help young people reconnect with real life.
+
+The organization focuses on sport, volunteering, and skill-building.
+
+Section 3: The problem we solve
+
+Headline:
+“The Problem Is Real. So Is the Opportunity.”
+
+Explain the relationship between excessive social media use and:
+
+* Anxiety.
+* Reduced productivity.
+* Distorted self-image.
+* Social isolation.
+* Reduced real-world interaction.
+
+Present this section through a strong editorial design.
+
+Do not make unsupported medical claims.
+
+Section 4: Our vision
+
+Use a prominent navy section.
+
+“Our vision is to build a generation of socially aware, empowered, and creative young leaders — who choose real experiences over screens, and use their energy to create positive change beyond limits.”
+
+Section 5: Our mission
+
+Present the mission in a clean and readable layout.
+
+* Reduce the harmful impact of excessive social media use among Jordanian youth aged 18–27.
+* Provide meaningful real-world alternatives through sport, volunteering, and skill-building.
+* Empower recent graduates with life skills, digital literacy, and professional networks.
+* Build bridges between youth, the private sector, universities, and civil society.
+* Generate sustained social impact through a self-financing social enterprise model.
+
+Section 6: Our audience
+
+Show the three audience profiles:
+
+THE NEW GRADUATE
+Age 21–24.
+Job-seeking.
+Needs direction, confidence, projects, certifications, and peer networks.
+
+THE ASPIRING BUILDER
+Age 22–27.
+Has ideas but needs structure, workshops, mentors, collaboration, and a community.
+
+THE CHANGE-MAKER
+Age 20–26.
+Wants meaningful civic action, volunteering leadership, and measurable community impact.
+
+Create three distinct editorial profiles.
+
+Section 7: Our values
+
+Present values through clear visual storytelling.
+
+Suggested themes:
+
+* Real connection.
+* Youth empowerment.
+* Positive impact.
+* Continuous growth.
+* Community collaboration.
+* Creativity and initiative.
+
+Clearly present these as design-organized brand themes, not as additional officially approved statements.
+
+Section 8: Meet the team
+
+Create a team section that can accommodate:
+
+* Team member photograph.
+* Name.
+* Position.
+* Short biography.
+* LinkedIn profile.
+
+IMPORTANT: Do not invent founders, names, titles, biographies, or photographs.
+
+If team details are unavailable, build a beautiful editable team section that can be populated later.
+
+⸻
+
+9. WHAT WE DO PAGE
+
+This page should provide a deeper experience of the three pillars.
+
+Use three large visual sections with clear navigation between them.
+
+Each program should have:
+
+1. Program introduction.
+2. Its purpose.
+3. Types of activities.
+4. What participants gain.
+5. Related photographs.
+6. Related events.
+7. Join this program CTA.
+
+Beyond Sport
+
+Show:
+
+* Dodgeball.
+* Badminton.
+* Hiking.
+* Frisbee.
+* Team sports.
+* Corporate sports days.
+
+Focus on teamwork, physical activity, confidence, and genuine human connection.
+
+Beyond Volunteering
+
+Show:
+
+* Community support.
+* Orphan support.
+* Clothing banks.
+* Community clean-ups.
+* Ramadan initiatives.
+* Beyond Iftar.
+* Youth-led volunteering.
+
+Focus on civic contribution and meaningful participation.
+
+Beyond the Box
+
+Show:
+
+* AI tools.
+* Digital productivity.
+* Communication.
+* Leadership.
+* Emotional intelligence.
+* English learning.
+* PMP fundamentals.
+* Project management.
+* Entrepreneurship.
+* Photography.
+* Creative expression.
+* Beyond Talks.
+
+Focus on employability, practical knowledge, creativity, and professional development.
+
+Use an interactive navigation system allowing users to jump between the three pillars.
+
+⸻
+
+10. EVENTS PAGE
+
+Create a professional events discovery experience.
+
+This page should feel like a real community events platform.
+
+Header
+
+Headline:
+“Find Your Next Experience.”
+
+Description:
+“Discover activities, meet new people, learn something new, and make every moment count.”
+
+Event categories
+
+Provide filtering by:
+
+* All Events.
+* Sport.
+* Volunteering.
+* Beyond the Box.
+* Workshops.
+* Community Activities.
+
+Event display
+
+Use a clean event grid or editorial listing.
+
+Each event card must display:
+
+* Event image.
+* Category.
+* Event title.
+* Date.
+* Time, if available.
+* Location, if available.
+* Short description.
+* Registration status.
+* Details link.
+
+Event details
+
+Create an event detail page or expandable details experience.
+
+Include:
+
+* Event cover.
+* Event description.
+* What participants can expect.
+* Date and location.
+* Registration CTA.
+* Related events.
+
+Past events
+
+Create a dedicated previous-events section.
+
+Show real historical events when data is available.
+
+Registration
+
+Create a clean registration experience with:
+
+* Full name.
+* Email.
+* Phone number.
+* Age.
+* University or organization.
+* Selected event.
+* Relevant optional information.
+* Consent checkbox.
+
+Use proper field validation and clear error messages.
+
+Do not collect unnecessary personal information.
+
+The registration system must be genuinely connected to a backend or submission service when configured.
+
+Do not display a fake successful registration message when no submission has occurred.
+
+⸻
+
+11. JOIN US PAGE
+
+This page should convert interested visitors into community members.
+
+Hero
+
+Headline:
+“Your Place Is Beyond.”
+
+Description:
+“Whether you want to play, volunteer, learn, or lead, there’s a place for you in the Beyond community.”
+
+Why join?
+
+Explain the benefits:
+
+* Meet like-minded young people.
+* Participate in real-world experiences.
+* Develop professional and personal skills.
+* Discover new opportunities.
+* Build meaningful friendships.
+* Contribute to positive social impact.
+* Become part of a growing youth network.
+
+Membership registration form
+
+Create a beautifully designed, simple, mobile-friendly form.
+
+Fields:
+
+1. Full Name.
+2. Email Address.
+3. Phone Number.
+4. Age.
+5. City / Governorate.
+6. University or Institution.
+7. Current Status:
+    * University Student.
+    * Recent Graduate.
+    * Employed.
+    * Other.
+8. Areas of Interest:
+    * Sport.
+    * Volunteering.
+    * Beyond the Box.
+    * All Programs.
+9. Why would you like to join Beyond? (optional).
+10. Privacy consent.
+
+Include:
+
+* Clear labels.
+* Helpful placeholders.
+* Validation.
+* Required-field indicators.
+* Loading state.
+* Success state after genuine submission.
+* Error handling.
+* Accessible input fields.
+
+Keep the registration experience short and easy.
+
+Do not force users to complete unnecessary steps.
+
+⸻
+
+12. GALLERY PAGE
+
+Create an immersive visual storytelling experience.
+
+Headline:
+“Every Moment Has a Story.”
+
+Subheading:
+“Explore the experiences, connections, and memories created by our community.”
+
+Gallery categories
+
+* All.
+* Beyond Sport.
+* Beyond Volunteering.
+* Beyond the Box.
+* Community Events.
+
+Visual requirements
+
+Use an editorial masonry grid with varied image dimensions.
+
+Include:
+
+* Hover effects.
+* Smooth image transitions.
+* Image lightbox.
+* Next and previous controls.
+* Keyboard navigation.
+* Image captions where available.
+* Category filters.
+
+Use actual supplied Beyond photographs wherever possible.
+
+Do not present stock photos as historical Beyond activities.
+
+On mobile, create a clean two-column or single-column layout depending on screen size.
+
+Images must load efficiently with appropriate optimization and lazy loading.
+
+⸻
+
+13. PARTNERS & SPONSORS PAGE
+
+Create a professional corporate partnership page.
+
+This page must appeal to:
+
+* Companies.
+* Private sector organizations.
+* Universities.
+* NGOs.
+* Community organizations.
+* Potential sponsors.
+
+Hero
+
+Headline:
+“Together, We Create Greater Impact.”
+
+Description:
+“Partner with Beyond Community to engage young people, create meaningful experiences, and support positive social change.”
+
+Why partner with Beyond?
+
+Use the actual portfolio information:
+
+1. Direct Youth Reach
+    Access to an engaged youth network, with opportunities for continued growth.
+2. CSR & Brand Credibility
+    Authentic social impact association through real community participation.
+3. Talent Pipeline
+    Access to skilled and motivated recent graduates.
+4. Co-Branded Events
+    Collaborative events that create engagement and community visibility.
+5. Social Media Exposure
+    Brand visibility through Beyond’s social media presence.
+
+Partnership opportunities
+
+Show different collaboration possibilities:
+
+* Event Sponsorship.
+* Corporate Social Responsibility.
+* Educational Partnerships.
+* University Collaborations.
+* Community Initiatives.
+* Strategic Partnerships.
+
+Partner logos
+
+Display verified logos only.
+
+Do not fabricate sponsor relationships or imply partnerships that have not been confirmed.
+
+Partnership inquiry form
+
+Fields:
+
+* Organization Name.
+* Contact Person.
+* Business Email.
+* Phone.
+* Partnership Type.
+* Message.
+
+CTA:
+“Start a Partnership”
+
+⸻
+
+14. CONTACT US PAGE
+
+Create an approachable, elegant contact page.
+
+Headline:
+“Let’s Start Something Meaningful.”
+
+Show:
+
+* Location: Amman, Jordan.
+* Instagram: @beyond.cmty.
+* LinkedIn: only if the verified official URL is available.
+* Official email: only if provided.
+* Website: beyond.cmty.
+
+Contact form
+
+Fields:
+
+* Name.
+* Email.
+* Subject.
+* Message.
+
+Include validation and genuine submission handling.
+
+Add a visual location section or map when the exact official location is available.
+
+Never invent a street address or map coordinates.
+
+⸻
+
+15. FAQ PAGE
+
+Create a well-organized FAQ experience with expandable accordion items.
+
+Suggested questions:
+
+1. What is Beyond Community?
+2. Who can join Beyond?
+3. Is Beyond only for university students?
+4. What programs does Beyond offer?
+5. How can I participate in an event?
+6. Are Beyond activities free?
+7. How can I become a volunteer?
+8. Can companies collaborate with Beyond?
+9. How can my organization become a partner?
+10. Where does Beyond operate?
+
+Write answers using verified portfolio information.
+
+For information that is not established, use cautious wording and direct the visitor to the official contact channel rather than inventing policies.
+
+Include a CTA at the bottom:
+“Still Have Questions? Talk to Us.”
+
+⸻
+
+16. INTERACTION AND ANIMATION SYSTEM
+
+Motion should make the website feel polished and alive.
+
+Use animation strategically.
+
+Page loading
+
+* Elegant initial page reveal.
+* Subtle logo introduction if appropriate.
+* No long loading screens.
+* Never block access to content.
+
+Scroll animations
+
+* Smooth section entrances.
+* Gentle image reveals.
+* Subtle text transitions.
+* Count-up statistics.
+* Carefully controlled parallax.
+
+Hover interactions
+
+* Buttons should have subtle hover states.
+* Images can zoom slightly.
+* Links should have clear transitions.
+* Navigation indicators should animate smoothly.
+
+CTA buttons
+
+Create visually consistent primary and secondary buttons.
+
+Primary:
+Navy background with appropriate contrasting text, or gold background with navy text.
+
+Secondary:
+Outlined or text-based buttons.
+
+Animation rules
+
+* Use GSAP and ScrollTrigger where genuinely beneficial.
+* Use CSS transitions for simple interactions.
+* Avoid unnecessary animation libraries.
+* Respect prefers-reduced-motion.
+* Keep animations smooth on mobile.
+* Never sacrifice usability for visual effects.
+* Avoid scroll hijacking.
+* Never make users wait for animations before interacting.
+
+The overall experience should feel fluid, premium, and natural.
+
+⸻
+
+17. RESPONSIVE DESIGN
+
+This is a mandatory requirement.
+
+Design and test every page for:
+
+* Large desktop screens.
+* Standard laptops.
+* Tablets.
+* Mobile phones.
+* Small mobile screens.
+
+Do not simply shrink the desktop layout.
+
+Create a genuinely responsive experience.
+
+Desktop
+
+* Wide editorial layouts.
+* Strong image compositions.
+* Large typography.
+* Carefully controlled whitespace.
+* Well-balanced grids.
+
+Tablet
+
+* Adapt grids.
+* Adjust typography.
+* Simplify overlapping elements.
+* Maintain clear hierarchy.
+
+Mobile
+
+* Mobile-first navigation.
+* Readable typography.
+* Proper image crops.
+* Comfortable touch targets.
+* Full-width CTAs where appropriate.
+* Proper spacing.
+* Simplified visual compositions.
+* No horizontal overflow.
+* Easy form interaction.
+
+Test at widths around 360px, 390px, 768px, 1024px, and 1440px.
+
+⸻
+
+18. TECHNICAL IMPLEMENTATION
+
+Build this as a real, maintainable website.
+
+If an existing codebase is provided, inspect it first and preserve its working architecture where appropriate.
+
+If starting from scratch, use:
+
+* React.
+* TypeScript where supported by the existing project.
+* Tailwind CSS or a well-organized CSS architecture.
+* React Router or the appropriate routing system.
+* GSAP for selected animations.
+* Lucide icons.
+* Reusable components.
+
+Use Next.js if the project environment supports it and it is appropriate for the existing architecture.
+
+Do not introduce unnecessary dependencies.
+
+Code architecture
+
+Organize the application into:
+
+* Layouts.
+* Components.
+* Pages.
+* Sections.
+* Navigation.
+* Forms.
+* Reusable UI elements.
+* Data.
+* Utilities.
+* Styles.
+* Assets.
+
+Use reusable components for:
+
+* Header.
+* Footer.
+* Buttons.
+* Event cards.
+* Program sections.
+* Statistics.
+* Gallery.
+* Form inputs.
+* FAQ accordion.
+* Section headings.
+
+Keep content separate from presentation wherever possible.
+
+Content management readiness
+
+Structure events, team members, gallery items, partners, and program information as editable data.
+
+Make it straightforward to connect a CMS or database later.
+
+Do not hardcode repeated content throughout multiple components.
+
+Backend readiness
+
+Prepare the application for backend integration.
+
+Use appropriate APIs or a database when available.
+
+Do not expose API keys or secrets in frontend code.
+
+Use environment variables for integrations.
+
+All forms must have real submission logic once their backend is configured.
+
+If backend credentials are unavailable, clearly distinguish the implemented frontend from the pending integration.
+
+⸻
+
+19. ACCESSIBILITY, SEO AND PERFORMANCE
+
+Accessibility
+
+Implement:
+
+* Semantic HTML.
+* Accessible navigation.
+* Proper heading hierarchy.
+* Keyboard-accessible controls.
+* Visible focus indicators.
+* Appropriate image alt text.
+* Form labels.
+* Accessible validation messages.
+* Good contrast.
+* Reduced motion support.
+
+SEO
+
+Create:
+
+* Unique page titles.
+* Meta descriptions.
+* Open Graph metadata.
+* Social sharing images.
+* Semantic page structure.
+* Descriptive URLs.
+* Sitemap readiness.
+* Robots.txt readiness.
+* Organization structured data where appropriate.
+
+Suggested homepage title:
+
+Beyond Community | Empowering Youth. Building Futures.
+
+Suggested description:
+
+Discover Beyond Community, a Jordanian youth-led social enterprise empowering young people through sport, volunteering, and skill-building experiences.
+
+Performance
+
+* Optimize images.
+* Use modern image formats where possible.
+* Lazy-load below-the-fold images.
+* Avoid unnecessary JavaScript.
+* Minimize layout shifts.
+* Optimize fonts.
+* Avoid oversized media.
+* Keep the website fast on mobile networks.
+
+⸻
+
+20. CONTENT AND DATA INTEGRITY
+
+The attached portfolio is the primary source of truth.
+
+Use its actual information.
+
+Important verified portfolio figures:
+
+* 1,000+ young people engaged.
+* 40+ company and community partnerships.
+* 60+ sports events.
+* 30+ volunteering and extracurricular events.
+* Core audience: ages 18–27.
+* 70% of participants are university graduates, according to the portfolio.
+* Impact goal: engage over 100,000 youth by 2028.
+
+The portfolio also describes a revenue model:
+
+* 40% Corporate Sponsorships.
+* 25% Paid Workshops & Training.
+* 20% Partnership Services.
+* 15% Selective Grants.
+
+This revenue breakdown may be used in an appropriate organizational or partnership section, but it should not dominate the public-facing homepage.
+
+Important restrictions:
+
+* Never invent team members.
+* Never invent partners.
+* Never invent sponsors.
+* Never invent event dates.
+* Never invent testimonials.
+* Never invent contact details.
+* Never invent achievements.
+* Never change the organization’s mission.
+* Clearly distinguish achieved metrics from future targets.
+
+If information is missing, build the relevant section in a way that allows the organization to add the information later.
+
+⸻
+
+21. FINAL QUALITY REQUIREMENTS
+
+Before considering the website complete, perform a comprehensive quality review.
+
+Visual review
+
+Check:
+
+* Is the logo used correctly?
+* Are the brand colors consistent?
+* Does the typography match the original brand?
+* Does the homepage create a memorable first impression?
+* Are images high quality?
+* Are sections visually varied?
+* Does the website look professionally art-directed?
+* Does it avoid generic AI aesthetics?
+
+Functional review
+
+Check every navigation item.
+
+Check every button.
+
+Check every CTA.
+
+Check every form.
+
+Check all filters.
+
+Check all accordion interactions.
+
+Check event navigation.
+
+Check the gallery lightbox.
+
+Check mobile navigation.
+
+No dead buttons.
+
+No broken links.
+
+No fake success messages.
+
+No placeholder sections presented as finished content.
+
+Responsive review
+
+Test all major layouts on desktop, tablet, and mobile.
+
+Fix:
+
+* Overflow.
+* Broken grids.
+* Overlapping text.
+* Incorrect image cropping.
+* Inconsistent spacing.
+* Small touch targets.
+
+Technical review
+
+* Fix console errors.
+* Fix build errors.
+* Fix broken imports.
+* Fix routing problems.
+* Check image loading.
+* Check font loading.
+* Check animation performance.
+* Ensure all pages load correctly.
+
+⸻
+
+22. EXECUTION INSTRUCTIONS — READ CAREFULLY
+
+Do not respond with a design proposal.
+
+Do not merely explain how you would build the website.
+
+Do not produce a static mockup.
+
+Do not stop after creating the homepage.
+
+Actually implement the complete website.
+
+Start by inspecting the existing project and reference materials.
+
+Then establish the design system and implement all pages and reusable components.
+
+Prioritize the following:
+
+1. Outstanding visual identity.
+2. Clear user experience.
+3. Exceptional homepage.
+4. Complete page architecture.
+5. Functional navigation and interactions.
+6. Responsive behavior.
+7. Clean and maintainable code.
+8. Performance and accessibility.
+
+Make thoughtful creative decisions independently instead of asking unnecessary questions.
+
+When a piece of real-world information is unavailable, use an editable content structure rather than fabricating it.
+
+The final result should feel like a website commissioned by a serious international creative agency.
+
+The standard is not “a good AI-generated website.”
+
+The standard is:
+
+A distinctive, premium, modern, human-centered digital home for Beyond Community — a brand that inspires young people to step beyond the screen and experience life together.
+
+Build something unforgettable.

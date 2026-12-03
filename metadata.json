@@ -1,0 +1,6 @@
+{
+  "name": "Beyond Community",
+  "description": "Discover Beyond Community, a Jordanian youth-led social enterprise empowering young people through sport, volunteering, and skill-building experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
